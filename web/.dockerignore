@@ -1,0 +1,11 @@
+# Build context of the web image (web/Dockerfile): sources only, like a fresh clone.
+node_modules
+.next
+out
+.env*
+*.tsbuildinfo
+next-env.d.ts
+Dockerfile
+.dockerignore
+**/.DS_Store
+npm-debug.log*

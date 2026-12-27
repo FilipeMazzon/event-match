@@ -1,0 +1,8 @@
+# Build context of the Go API image (./Dockerfile). The web app has its own: web/.dockerignore.
+.git
+.idea
+.env*
+web
+Dockerfile
+docker-compose.yml
+**/.DS_Store
